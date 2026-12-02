@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=AI Chinese Tutor
+Name[zh_CN]=AI 中文助手
+Comment=Learn Chinese conversationally with Gemini
+Comment[zh_CN]=用 Gemini 聊天学中文
+Exec=/opt/ai-chinese-tutor/run.sh
+Path=/opt/ai-chinese-tutor
+Terminal=false
+Categories=Education;Languages;
+Keywords=Chinese;pinyin;HSK;learn;
+StartupNotify=true
